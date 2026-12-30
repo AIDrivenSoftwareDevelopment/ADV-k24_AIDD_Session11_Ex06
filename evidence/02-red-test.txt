@@ -1,0 +1,165 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (408.4477ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (10.3374ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (18.8993ms)
+✔ hai lịch liền kề đều được nhận (21.5666ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (23.2826ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (9.676ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (22.4889ms)
+✔ hủy lịch không tồn tại trả 404 (4.7045ms)
+✔ hủy lịch trong tương lai thì được (343.1665ms)
+✖ hủy lịch ngày đã qua bị từ chối 409 và giữ nguyên trạng thái Đã đặt (30.4724ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:32:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+✖ hủy lịch đã bắt đầu trong hôm nay bị từ chối 409 và giữ nguyên trạng thái Đã đặt (30.6338ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:43:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+✖ hủy các buổi còn lại chỉ hủy các buổi chưa bắt đầu, giữ nguyên buổi đã qua (24.6273ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   7,
+      8,
+      9
+    ]
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:66:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 7, 8, 9 ],
+    expected: [ 8, 9 ],
+    operator: 'deepStrictEqual'
+  }
+
+✖ hủy các buổi còn lại khi mọi buổi đều đã qua thì từ chối 409 (25.8988ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:87:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+ℹ tests 13
+ℹ suites 0
+ℹ pass 9
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 917.3113
+
+✖ failing tests:
+
+test at tests\cancel-started.test.js:27:1
+✖ hủy lịch ngày đã qua bị từ chối 409 và giữ nguyên trạng thái Đã đặt (30.4724ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:32:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+test at tests\cancel-started.test.js:38:1
+✖ hủy lịch đã bắt đầu trong hôm nay bị từ chối 409 và giữ nguyên trạng thái Đã đặt (30.6338ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:43:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+test at tests\cancel-started.test.js:48:1
+✖ hủy các buổi còn lại chỉ hủy các buổi chưa bắt đầu, giữ nguyên buổi đã qua (24.6273ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   7,
+      8,
+      9
+    ]
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:66:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 7, 8, 9 ],
+    expected: [ 8, 9 ],
+    operator: 'deepStrictEqual'
+  }
+
+test at tests\cancel-started.test.js:74:1
+✖ hủy các buổi còn lại khi mọi buổi đều đã qua thì từ chối 409 (25.8988ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:87:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }

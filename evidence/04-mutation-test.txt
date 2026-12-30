@@ -1,0 +1,60 @@
+=== Mutation: weaken canCancel to row.date >= currentDate (bo so gio bat dau trong hom nay) ===
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (497.3385ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (17.4041ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (18.8364ms)
+✔ hai lịch liền kề đều được nhận (17.6682ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (27.5239ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (12.1878ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (22.5238ms)
+✔ hủy lịch không tồn tại trả 404 (7.8396ms)
+✔ hủy lịch trong tương lai thì được (599.5014ms)
+✔ hủy lịch ngày đã qua bị từ chối 409 và giữ nguyên trạng thái Đã đặt (27.7167ms)
+✖ hủy lịch đã bắt đầu trong hôm nay bị từ chối 409 và giữ nguyên trạng thái Đã đặt (23.5701ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:43:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+✔ hủy các buổi còn lại chỉ hủy các buổi chưa bắt đầu, giữ nguyên buổi đã qua (26.8736ms)
+✔ hủy các buổi còn lại khi mọi buổi đều đã qua thì từ chối 409 (21.4659ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 12
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1309.6195
+
+✖ failing tests:
+
+test at tests\cancel-started.test.js:38:1
+✖ hủy lịch đã bắt đầu trong hôm nay bị từ chối 409 và giữ nguyên trạng thái Đã đặt (23.5701ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex06/app/tests/cancel-started.test.js:43:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual'
+  }
